@@ -1,0 +1,15 @@
+$ PATH=/workspace/nextwork-portfolio/.venv/bin:$PATH python -m pytest -q -p no:cacheprovider tests && printf 'Hello\ngood morning\nhey there\nwhat is the weather on mars\n' | /workspace/nextwork-portfolio/.venv/bin/python chat.py && TF_PLUGIN_CACHE_DIR=/workspace/nextwork-portfolio/tf-plugin-cache terraform init -backend=false -input=false >/dev/null && terraform validate -no-color; rc=$?; rm -rf .terraform .terraform.lock.hcl .build; exit $rc
+
+...                                                                      [100%]
+3 passed in 0.01s
+BankerBot (type 'quit' to exit)
+you> Hello
+bot> Hi! I'm BB, the Banking Bot. How can I help you today?
+you> good morning
+bot> Hey there, I'm BankerBot! I can check your balance or move money. What do you need?
+you> hey there
+bot> Hi! I'm BB, the Banking Bot. How can I help you today?
+you> what is the weather on mars
+bot> Sorry, I didn't follow that. You can ask me for your balance, to move money between your accounts, or to pay a bill.
+Success! The configuration is valid.
+[exit code 0]

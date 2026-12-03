@@ -1,0 +1,28 @@
+=== REAL AWS RUN: nextwork-build-a-chatbot-with-amazon-lex  2026-12-02 21:04 CST  region us-east-1 ===
+[21:04:22] created IAM role NW-LexRole-f777ee (Lex runtime role)
+[21:04:33] created Lex V2 bot BankerBot-f777ee (YUXSTOVFXD)
+  intent WelcomeIntent: 7 utterances, slots=[]
+  intent FallbackIntent: custom closing response
+[21:04:37] building locale en_US ...
+[21:05:02] locale built
+
+=== Conversation with the REAL bot (lexv2-runtime recognize-text, TestBotAlias) ===
+--- new session
+you> Hello
+bot> Hi! I'm BB, the Banking Bot. How can I help you today?   [intent=WelcomeIntent state=Fulfilled]
+--- new session
+you> Hi BankerBot
+bot> Hi! I'm BB, the Banking Bot. How can I help you today?   [intent=WelcomeIntent state=Fulfilled]
+--- new session
+you> Can you help me?
+bot> Hey there, I'm BankerBot! I can check your balance or move money. What do you need?   [intent=WelcomeIntent state=Fulfilled]
+--- new session
+you> what is the weather on Mars
+bot> Sorry, I am having trouble understanding. Can you describe what you'd like to do in a few words? I can help you find your account balance, transfer funds and make a payment.   [intent=FallbackIntent state=Fulfilled]
+
+=== TEARDOWN 21:05:04 ===
+deleted Lex bot YUXSTOVFXD
+deleted IAM role NW-LexRole-f777ee
+bots left in account: none
+lambdas left: none
+=== teardown verified 21:05:07 ===
